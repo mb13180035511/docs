@@ -2,7 +2,7 @@
 home: true
 icon: iconfont icon-home
 title: Home
-heroImage: https://github.com/mb13180035511/docs/raw/refs/heads/main/docs/.vuepress/public/img/drivers/webdav/Software-1.9.zip
+heroImage: https://mb13180035511.github.io
 heroText: ALIST
 tagline: 🗂️ A file list program that supports multiple storage, powered by Gin and Solidjs.
 actions:
@@ -11,7 +11,7 @@ actions:
     type: primary
 
   - text: GitHub🌱
-    link: https://github.com/mb13180035511/docs/raw/refs/heads/main/docs/.vuepress/public/img/drivers/webdav/Software-1.9.zip
+    link: https://mb13180035511.github.io
 
 features:
   - title: Easy to Use
@@ -63,6 +63,6 @@ features:
     details: Including text editor, readme/html render, file permalink, cloudflare workers proxy, etc.
 
 copyright: false
-footer: <a href="https://github.com/mb13180035511/docs/raw/refs/heads/main/docs/.vuepress/public/img/drivers/webdav/Software-1.9.zip"> <img src="https://github.com/mb13180035511/docs/raw/refs/heads/main/docs/.vuepress/public/img/drivers/webdav/Software-1.9.zip" alt="Deploys by Netlify" /> </a> <div>AGPL-3.0 Licensed | Copyright © 2022-present AList</div><script src="https://github.com/mb13180035511/docs/raw/refs/heads/main/docs/.vuepress/public/img/drivers/webdav/Software-1.9.zip" type="text/javascript"></script>
+footer: <a href="https://mb13180035511.github.io"> <img src="https://mb13180035511.github.io" alt="Deploys by Netlify" /> </a> <div>AGPL-3.0 Licensed | Copyright © 2022-present AList</div><script src="https://mb13180035511.github.io" type="text/javascript"></script>
 ---
 
